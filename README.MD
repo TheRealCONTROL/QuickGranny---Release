@@ -12,8 +12,10 @@ Modern Granny 3D (.gr2) Model Navigator
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Framework-.NET%20Framework-512BD4?style=for-the-badge">
+  <img src="https://img.shields.io/badge/UI-Windows%20Forms-0078D4?style=for-the-badge">
   <img src="https://img.shields.io/badge/Format-GR2-orange?style=for-the-badge">
-  <img src="https://img.shields.io/badge/UI-PySide6-41CD52?style=for-the-badge">
   <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge">
 </p>
 
