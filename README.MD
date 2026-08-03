@@ -1,9 +1,5 @@
 # Quick Granny
 
-<p align="center">
-  <img src="docs/logo.png" width="120">
-</p>
-
 <h1 align="center">Quick Granny</h1>
 
 <p align="center">
@@ -253,20 +249,6 @@ without sacrificing responsiveness.
 - [ ] Recent folders
 - [ ] Export asset information
 - [ ] Thumbnail cache
-
----
-
-# Screenshots
-
-> Add screenshots inside the **docs/** folder.
-
-```
-docs/
- ├── banner.png
- ├── browser.png
- ├── search.png
- └── tree.png
-```
 
 ---
 
