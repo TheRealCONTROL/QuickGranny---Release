@@ -262,12 +262,28 @@ The result is a modern, lightweight, and efficient navigation tool built specifi
 
 ---
 
-# License
+# ❤️ Credits
 
-MIT License
+Developed by **CONTROL**
+
+### Discord
+
+```
+control69
+```
+
+### More Projects
+
+https://pay2win-store.vercel.app/
+
+https://metin2.dev/profile/32316-control/
 
 ---
 
-<p align="center">
-Made with ❤️ by <strong>CONTROL</strong>
-</p>
+## License
+
+Feel free to use this application for personal or commercial purposes.
+
+If you redistribute it, please keep the original credits.
+
+⭐ If you like the project, consider leaving a star.
